@@ -1,24 +1,16 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:0284C7&height=190&section=header&text=NARAWIT%20SURAPHAN&fontSize=44&fontColor=F8FAFC&fontAlignY=36&desc=AI%20Agent%20Skills%20%E2%80%A2%20Developer%20Tools%20%E2%80%A2%20Systems%20%26%20Local%20LLMs&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Narawit Suraphan Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:0284C7&height=190&section=header&text=NARAWIT%20SURAPHAN&fontSize=44&fontColor=F8FAFC&fontAlignY=36&desc=AI%20Agent%20Skills%20%E2%80%A2%20Developer%20Tools%20%E2%80%A2%20Systems%20%E2%80%A2%20Local%20LLMs&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Narawit Suraphan Banner" />
 
 <!-- Typing Animation -->
-<a href="https://github.com/narawitsuraphan">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&height=42&lines=%24+whoami+%E2%86%92+Narawit+Suraphan+(NS-Studio);Building+Multi-Terminal+Desktop+Apps+%26+AI+Agent+Skills;Exploring+Low-Level+C%2FC%2B%2B%2C+Direct+I%2FO+%26+Local+LLM+Inference;Ship+fast.+Automate+workflows.+Keep+it+clean." alt="Typing SVG" />
-</a>
+<a href="https://github.com/narawitsuraphan"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&height=42&lines=%24+whoami+%E2%86%92+Narawit+Suraphan+(NS-Studio);Building+Multi-Terminal+Desktop+Apps+%26+AI+Agent+Skills;Exploring+Low-Level+C%2FC%2B%2B%2C+Direct+I%2FO+%26+Local+LLM+Inference;Ship+fast.+Automate+workflows.+Keep+it+clean." alt="Typing SVG" /></a>
 
 <!-- Live Status & Social Badges -->
 <p align="center">
-  <a href="https://ollama.com/NS-Studio">
-    <img src="https://img.shields.io/badge/Ollama-NS--Studio-0F172A?style=for-the-badge&logo=ollama&logoColor=38BDF8" alt="Ollama NS-Studio" />
-  </a>
-  <a href="https://github.com/narawitsuraphan?tab=repositories">
-    <img src="https://img.shields.io/github/stars/narawitsuraphan?affiliations=OWNER&style=for-the-badge&logo=github&label=Stars&color=0284C7&labelColor=0F172A" alt="GitHub Stars" />
-  </a>
-  <a href="https://github.com/narawitsuraphan?tab=followers">
-    <img src="https://img.shields.io/github/followers/narawitsuraphan?style=for-the-badge&logo=github&label=Followers&color=1E293B&labelColor=0F172A" alt="Followers" />
-  </a>
+  <a href="https://ollama.com/NS-Studio"><img src="https://img.shields.io/badge/Ollama-NS--Studio-0F172A?style=for-the-badge&logo=ollama&logoColor=38BDF8" alt="Ollama NS-Studio" /></a>
+  <a href="https://github.com/narawitsuraphan?tab=repositories"><img src="https://img.shields.io/github/stars/narawitsuraphan?affiliations=OWNER&style=for-the-badge&logo=github&label=Stars&color=0284C7&labelColor=0F172A" alt="GitHub Stars" /></a>
+  <a href="https://github.com/narawitsuraphan?tab=followers"><img src="https://img.shields.io/github/followers/narawitsuraphan?style=for-the-badge&logo=github&label=Followers&color=1E293B&labelColor=0F172A" alt="Followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=narawitsuraphan&label=Profile%20Views&color=0284C7&style=for-the-badge" alt="Profile Views" />
 </p>
 
